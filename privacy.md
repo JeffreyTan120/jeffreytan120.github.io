@@ -1,8 +1,8 @@
 # Translator Pro: Privacy Policy
 
-_Last updated: 25 October 2026_ · [Bahasa Melayu](privacy-ms)
+_Last updated: 16 December 2026_ · [Bahasa Melayu](privacy-ms)
 
-Translator Pro ("the app") is made by Jeffrey Tan Wai Hock, an individual developer in Malaysia ("we", "us"), who is responsible for this policy. Contact: cosmicbunny880@gmail.com.
+Translator Pro ("the app") is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"), which is responsible for this policy. Contact: support@cloudcinder.com.
 
 In short: **the app translates on your phone, has no accounts, and sends us nothing: not your text, voice, photos,
 screen or messages.** We have no servers that receive them. The app shows ads from Google, and Google receives some
@@ -98,4 +98,4 @@ If this policy changes, the new version will be posted here with a new date.
 
 ## Contact
 
-cosmicbunny880@gmail.com
+support@cloudcinder.com

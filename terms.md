@@ -1,8 +1,8 @@
 # Translator Pro: Terms of Use
 
-_Last updated: 25 October 2026_
+_Last updated: 16 December 2026_
 
-These terms apply to your use of Translator Pro ("the app"), made by Jeffrey Tan Wai Hock, an individual developer in Malaysia ("we", "us"). By
+These terms apply to your use of Translator Pro ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By
 installing or using the app you agree to them. The app is also covered by our [Privacy Policy](privacy). The
 same text is in the app (Settings → Terms of use).
 
@@ -66,4 +66,4 @@ you accept it. These terms are governed by the laws of Malaysia.
 
 ## 7. Contact
 
-cosmicbunny880@gmail.com
+support@cloudcinder.com
