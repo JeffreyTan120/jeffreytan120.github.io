@@ -6,9 +6,9 @@ description: "The terms of use of Music Player: MP3 & Visualizer."
 
 # Terms of use
 
-_Last updated: 20 November 2026_
+_Last updated: 16 December 2026_
 
-These terms apply to your use of Music Player: MP3 & Visualizer ("the app"), made by Jeffrey Tan Wai Hock, an individual developer in Malaysia ("we", "us"). By installing or using the app you agree to them. The app is also covered by our privacy policy (Settings → Privacy policy).
+These terms apply to your use of Music Player: MP3 & Visualizer ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By installing or using the app you agree to them. The app is also covered by our privacy policy (Settings → Privacy policy).
 
 ## Using the app
 
@@ -19,7 +19,7 @@ You may use the app for your own personal, lawful use. Don't use it to break the
 
 The app plays music you already have. You are responsible for having the right to play, share and copy the songs you use with it, including the songs you send with Sync from PC and share from the app.
 
-Listen together is for listening with friends near you. Don't use it to perform music in public, broadcast it, or give copies of songs to people who have no right to them.
+Listen together is for listening with friends, nearby or far away, a few at a time. Don't use it to perform music in public, broadcast it to an audience, or give copies of songs to people who have no right to them.
 
 
 ## Online music
@@ -59,4 +59,4 @@ We may update these terms; the new version will be posted with a new date, and u
 
 ## Contact
 
-cosmicbunny880@gmail.com
+support@cloudcinder.com
