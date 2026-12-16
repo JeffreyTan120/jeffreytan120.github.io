@@ -8,7 +8,7 @@ description: "What Music Player: MP3 & Visualizer does with information: no acco
 
 _Last updated: 16 December 2026_
 
-This policy explains what Music Player: MP3 & Visualizer ("the app") does with information, made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). In short: the app has no accounts, no ads and no analytics, and we run no server that collects or stores anything about you.
+This policy explains what Music Player: MP3 & Visualizer ("the app") does with information. The app is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"), who is responsible for it. In short: the app has no accounts, no ads and no analytics, and we run no server that collects or stores anything about you. The little that does leave your phone is described below, with why.
 
 ## Your music
 
@@ -28,18 +28,11 @@ When you join a session, the host sees your phone's name (as set in Android's se
 
 Friends without the app (an iPhone, for example) can join in their browser, on the same Wi-Fi or the host's hotspot: the browser opens a page from the host's phone itself and plays the songs from it, with no server in between. The host sees the name they type, if any. The browser keeps that name and a random listener number on their own device so the host's list knows them next time; nothing else is stored.
 
-Friends far away join with a link. The two phones (or the phone and the browser) meet for a few seconds on our connection server, run on Cloudflare, only to set up a direct, encrypted connection; Cloudflare's and Google's connection services (STUN) help them find each other. The songs then go straight from the host's phone to the friend and never pass through a server. The server keeps no record of the room, the songs or who joined. As with any direct connection, each side can see the other's internet address. The room's secret is only in the link, after the #, which is never sent to our website or server.
+Friends far away join with a link. The two phones (or the phone and the browser) meet for a few seconds on our connection server, run on Cloudflare, only to set up a direct, encrypted connection; Cloudflare's and Google's connection services (STUN) help them find each other. The songs then go straight from the host's phone to the friend and never pass through a server. We keep no record of the room, the songs or who joined; Cloudflare runs the server for us and may keep short technical logs (such as internet addresses) under its own terms. As with any direct connection, each side can see the other's internet address. The room's secret is only in the link, after the #, which is never sent to our website or server.
 
 Android requires the location and "nearby devices" permissions to find phones nearby over Bluetooth and Wi-Fi. The app uses them only for that; it does not read, keep or send your location.
 
 If you install the app from an invite link, Google Play passes the invite on to the app so the session opens on first launch. It is read on your phone and not sent anywhere.
-
-
-## Sync from PC
-
-With the PC app, your computer sends songs to your phone directly over the Wi-Fi you share.
-
-With the web page (sync in a browser), the page and the phone meet for a few seconds on our connection server, run on Cloudflare, only to set up a direct connection between them; Cloudflare's and Google's connection services (STUN) help them find each other. These services see your internet address, as any website does. The songs then go straight from the computer to the phone and never pass through a server. The server keeps no record of the songs, your phone or the page.
 
 
 ## Online music and links
@@ -51,9 +44,14 @@ With the web page (sync in a browser), the page and the phone meet for a few sec
 
 ## Camera, sharing and notifications
 
-- The camera is used only to scan an invite's or a PC's QR code, on your phone; no picture is kept or sent.
+- The camera is used only to scan an invite's QR code. The picture is read on your phone, by Google's ML Kit, and is not kept or sent. When the scanner is used, ML Kit sends Google technical details about the phone (maker, model, Android version) and how well the scanner worked, for diagnostics; Google says these are encrypted and not shared with others. Google's privacy policy applies: https://policies.google.com/privacy
 - When you share a song, a picture or a link, Android's share sheet sends it to the app you pick.
 - Notifications show what is playing, with its controls.
+
+
+## When you email us
+
+Send feedback opens your own email app with our address and a subject that names the app's version, your phone's model and its Android version; you can change or remove any of it before sending. When you write to us, we receive your email address, your message and anything you attach. We use them only to answer you and fix what you report, keep them while the conversation is useful and for at most 2 years after, and delete them sooner if you ask.
 
 
 ## Purchases and ratings
@@ -61,9 +59,39 @@ With the web page (sync in a browser), the page and the phone meet for a few sec
 Music Player Plus is bought through Google Play, once or as a subscription. Google handles the payment; the app only learns whether Plus is owned and, for a subscription, whether it is still running. If you rate the app, the rating goes to Google Play, not to us.
 
 
+## Why we use information
+
+- To make the features you choose work (Listen together, the Audius and Radio tabs, Music Player Plus): to provide the app you asked for (in the EU and the UK, the legal basis is performing our contract with you).
+- To answer your emails and fix problems: our legitimate interest in supporting the app and the people who use it.
+- The scanner's diagnostics sent by ML Kit: our legitimate interest in a scanner that works on every phone.
+- Google Play (purchases, ratings, install invites), Audius, Radio Browser and the radio stations handle what reaches them as their own businesses, under their own privacy policies.
+
+
+## Where information goes
+
+Cloudflare and Google run their services in many countries, including the United States, so the little information described above may be handled outside the country where you live. These companies say they protect such transfers with the safeguards the law requires (for example, the European Commission's standard contractual clauses).
+
+
+## Your rights
+
+Wherever you live, you can ask us what information about you we have, and ask us to correct it, delete it, give you a copy or stop using it: write to the address below and we will answer within a month. As we keep nothing about you except the emails you send us, most requests will be about those.
+
+In the EU, the UK and other places with similar laws, you can also object to how we use information and complain to your data protection authority. In Malaysia, these rights come from the Personal Data Protection Act 2010.
+
+
+## Tracking
+
+The app does not track you across other apps or websites and shows no ads. As there is no tracking, "Do Not Track" signals change nothing.
+
+
 ## Children
 
-The app is not directed at children under 13, and it collects no personal information from anyone.
+The app is not directed at children under 13, and we do not knowingly collect personal information from children.
+
+
+## Languages
+
+This policy is also in Bahasa Melayu: in the app, the language button at the top of this page; on the web, https://jeffreytan120.github.io/music-player/privacy-ms. If the two versions ever differ, the English version applies.
 
 
 ## Changes
