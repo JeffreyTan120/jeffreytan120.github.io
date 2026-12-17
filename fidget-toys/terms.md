@@ -19,6 +19,8 @@ You may use the app for your own personal, non-commercial use. Please do not cop
 
 Fidget Toys Plus is a one-time purchase made through Google Play. It unlocks the extra toys and pop sounds on the Google account that bought it, on any phone signed in to that account; use "Restore" in the app to get it back after reinstalling. Payments and refunds are handled by Google Play under its own terms and refund policy.
 
+If you are under 18, please ask a parent or guardian before buying. The app asks a grown-up before every purchase.
+
 
 ## The app as it is
 
