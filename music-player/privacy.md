@@ -1,7 +1,7 @@
 ---
 layout: music-player
-title: "Privacy policy · Music Player: MP3 & Visualizer"
-description: "What Music Player: MP3 & Visualizer does with information: no accounts, no ads, no tracking."
+title: "Privacy policy · Music Player: MP3 & Radio"
+description: "What Music Player: MP3 & Radio does with information: no accounts, no ads, no tracking."
 ---
 
 # Privacy policy

@@ -1,7 +1,7 @@
 ---
 layout: music-player
-title: "Terms of use · Music Player: MP3 & Visualizer"
-description: "The terms of use of Music Player: MP3 & Visualizer."
+title: "Terms of use · Music Player: MP3 & Radio"
+description: "The terms of use of Music Player: MP3 & Radio."
 ---
 
 # Terms of use

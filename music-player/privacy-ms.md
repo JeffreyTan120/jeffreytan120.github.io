@@ -1,7 +1,7 @@
 ---
 layout: music-player
-title: "Dasar privasi · Music Player: MP3 & Visualizer"
-description: "Apa yang dilakukan oleh Music Player: MP3 & Visualizer dengan maklumat: tiada akaun, tiada iklan, tiada penjejakan."
+title: "Dasar privasi · Music Player: MP3 & Radio"
+description: "Apa yang dilakukan oleh Music Player: MP3 & Radio dengan maklumat: tiada akaun, tiada iklan, tiada penjejakan."
 ---
 
 # Dasar privasi
