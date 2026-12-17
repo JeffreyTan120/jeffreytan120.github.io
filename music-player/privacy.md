@@ -6,7 +6,7 @@ description: "What Music Player: MP3 & Visualizer does with information: no acco
 
 # Privacy policy
 
-_Last updated: 16 December 2026_
+_Last updated: 17 December 2026_
 
 This policy explains what Music Player: MP3 & Visualizer ("the app") does with information. The app is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"), who is responsible for it. In short: the app has no accounts, no ads and no analytics, and we run no server that collects or stores anything about you. The little that does leave your phone is described below, with why.
 
@@ -44,7 +44,7 @@ If you install the app from an invite link, Google Play passes the invite on to 
 
 ## Camera, sharing and notifications
 
-- The camera is used only to scan an invite's QR code. The picture is read on your phone, by Google's ML Kit, and is not kept or sent. When the scanner is used, ML Kit sends Google technical details about the phone (maker, model, Android version) and how well the scanner worked, for diagnostics; Google says these are encrypted and not shared with others. Google's privacy policy applies: https://policies.google.com/privacy
+- The camera is used only to scan an invite's QR code. The picture is read on your phone, by the app itself, and is not kept or sent anywhere.
 - When you share a song, a picture or a link, Android's share sheet sends it to the app you pick.
 - Notifications show what is playing, with its controls.
 
@@ -63,7 +63,6 @@ Music Player Plus is bought through Google Play, once or as a subscription. Goog
 
 - To make the features you choose work (Listen together, the Audius and Radio tabs, Music Player Plus): to provide the app you asked for (in the EU and the UK, the legal basis is performing our contract with you).
 - To answer your emails and fix problems: our legitimate interest in supporting the app and the people who use it.
-- The scanner's diagnostics sent by ML Kit: our legitimate interest in a scanner that works on every phone.
 - Google Play (purchases, ratings, install invites), Audius, Radio Browser and the radio stations handle what reaches them as their own businesses, under their own privacy policies.
 
 

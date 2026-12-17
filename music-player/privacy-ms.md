@@ -6,7 +6,7 @@ description: "Apa yang dilakukan oleh Music Player: MP3 & Visualizer dengan makl
 
 # Dasar privasi
 
-_Kemas kini terakhir: 16 Disember 2026_
+_Kemas kini terakhir: 17 Disember 2026_
 
 Dasar ini menerangkan apa yang dilakukan oleh Music Player: MP3 & Visualizer ("aplikasi ini") dengan maklumat. Aplikasi ini dibuat oleh Cloud Cinder Technology (no. pendaftaran SSM 202603290103), perniagaan milik Jeffrey Tan Wai Hock di Malaysia ("kami"), yang bertanggungjawab ke atasnya. Ringkasnya: aplikasi ini tiada akaun, tiada iklan dan tiada analitik, dan kami tidak menjalankan pelayan yang mengumpul atau menyimpan apa-apa tentang anda. Sedikit maklumat yang keluar dari telefon anda diterangkan di bawah, bersama sebabnya.
 
@@ -44,7 +44,7 @@ Jika anda memasang aplikasi ini daripada pautan jemputan, Google Play menyampaik
 
 ## Kamera, perkongsian dan pemberitahuan
 
-- Kamera digunakan hanya untuk mengimbas kod QR jemputan. Gambar dibaca dalam telefon anda oleh ML Kit Google, dan tidak disimpan atau dihantar. Apabila pengimbas digunakan, ML Kit menghantar kepada Google butiran teknikal tentang telefon (pengeluar, model, versi Android) dan prestasi pengimbas, untuk diagnostik; Google menyatakan bahawa data ini disulitkan dan tidak dikongsi dengan pihak lain. Dasar privasi Google terpakai: https://policies.google.com/privacy
+- Kamera digunakan hanya untuk mengimbas kod QR jemputan. Gambar dibaca dalam telefon anda oleh aplikasi ini sendiri, dan tidak disimpan atau dihantar ke mana-mana.
 - Apabila anda berkongsi lagu, gambar atau pautan, helaian kongsi Android menghantarnya ke aplikasi yang anda pilih.
 - Pemberitahuan menunjukkan lagu yang sedang dimainkan, bersama kawalannya.
 
@@ -63,7 +63,6 @@ Music Player Plus dibeli melalui Google Play, sekali sahaja atau sebagai langgan
 
 - Untuk menjalankan ciri yang anda pilih (Listen together, tab Audius dan Radio, Music Player Plus): untuk menyediakan aplikasi yang anda minta (di EU dan UK, asas undang-undangnya ialah pelaksanaan kontrak kami dengan anda).
 - Untuk membalas e-mel anda dan membetulkan masalah: kepentingan sah kami dalam menyokong aplikasi ini dan penggunanya.
-- Diagnostik pengimbas yang dihantar oleh ML Kit: kepentingan sah kami dalam pengimbas yang berfungsi pada setiap telefon.
 - Google Play (pembelian, penilaian, jemputan pemasangan), Audius, Radio Browser dan stesen radio menguruskan apa yang sampai kepada mereka sebagai perniagaan mereka sendiri, di bawah dasar privasi mereka sendiri.
 
 
