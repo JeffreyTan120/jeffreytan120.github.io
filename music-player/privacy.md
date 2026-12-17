@@ -22,7 +22,7 @@ Your playlists, listening counts (used for suggestions and Most played), setting
 
 ## Listen together
 
-When you host a session, friends who join can play the songs in your queue from your phone, directly: over the Wi-Fi you share, or phone to phone over Bluetooth and Wi-Fi Direct (Google Play services' Nearby Connections) when there is no shared Wi-Fi. Nothing goes through a server. Only people with the session's code, QR code or invite link can join.
+When you host a session, friends who join can play the songs in your queue from your phone, directly, over the Wi-Fi you share. Nothing goes through a server. Your session is not listed or announced to anyone: only people you show your QR code to or send your invite link to can join.
 
 When you join a session, the host sees your phone's name (as set in Android's settings) in its list of listeners.
 
@@ -30,7 +30,7 @@ Friends without the app (an iPhone, for example) can join in their browser, on t
 
 Friends far away join with a link. The two phones (or the phone and the browser) meet for a few seconds on our connection server, run on Cloudflare, only to set up a direct, encrypted connection; Cloudflare's and Google's connection services (STUN) help them find each other. The songs then go straight from the host's phone to the friend and never pass through a server. We keep no record of the room, the songs or who joined; Cloudflare runs the server for us and may keep short technical logs (such as internet addresses) under its own terms. As with any direct connection, each side can see the other's internet address. The room's secret is only in the link, after the #, which is never sent to our website or server.
 
-Android requires the location and "nearby devices" permissions to find phones nearby over Bluetooth and Wi-Fi. The app uses them only for that; it does not read, keep or send your location.
+The app does not ask for location, Bluetooth or "nearby devices" permissions.
 
 If you install the app from an invite link, Google Play passes the invite on to the app so the session opens on first launch. It is read on your phone and not sent anywhere.
 

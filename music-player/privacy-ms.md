@@ -22,7 +22,7 @@ Senarai main, kiraan main (untuk cadangan dan Most played), tetapan dan sama ada
 
 ## Listen together (dengar bersama)
 
-Apabila anda menjadi hos sesi, rakan yang menyertai boleh memainkan lagu dalam baris gilir anda terus dari telefon anda: melalui Wi-Fi yang sama, atau dari telefon ke telefon melalui Bluetooth dan Wi-Fi Direct (Nearby Connections dalam perkhidmatan Google Play) jika tiada Wi-Fi yang sama. Tiada apa-apa yang melalui pelayan. Hanya orang yang mempunyai kod sesi, kod QR atau pautan jemputan boleh menyertai.
+Apabila anda menjadi hos sesi, rakan yang menyertai boleh memainkan lagu dalam baris gilir anda terus dari telefon anda, melalui Wi-Fi yang sama. Tiada apa-apa yang melalui pelayan. Sesi anda tidak disenaraikan atau diumumkan kepada sesiapa: hanya orang yang anda tunjukkan kod QR atau hantarkan pautan jemputan boleh menyertai.
 
 Apabila anda menyertai sesi, hos melihat nama telefon anda (seperti yang ditetapkan dalam tetapan Android) dalam senarai pendengarnya.
 
@@ -30,7 +30,7 @@ Rakan tanpa aplikasi ini (contohnya pengguna iPhone) boleh menyertai melalui pel
 
 Rakan yang jauh menyertai melalui pautan. Kedua-dua telefon (atau telefon dan pelayar) bertemu selama beberapa saat pada pelayan sambungan kami, yang dijalankan di Cloudflare, hanya untuk mewujudkan sambungan terus yang disulitkan; perkhidmatan sambungan (STUN) Cloudflare dan Google membantu mereka mencari satu sama lain. Lagu kemudian dihantar terus dari telefon hos kepada rakan itu dan tidak melalui mana-mana pelayan. Kami tidak menyimpan rekod bilik, lagu atau siapa yang menyertai; Cloudflare menjalankan pelayan itu untuk kami dan mungkin menyimpan log teknikal yang ringkas (seperti alamat internet) di bawah terma mereka sendiri. Seperti mana-mana sambungan terus, setiap pihak dapat melihat alamat internet pihak yang satu lagi. Rahsia bilik hanya ada dalam pautan, selepas tanda #, yang tidak pernah dihantar ke laman web atau pelayan kami.
 
-Android memerlukan kebenaran lokasi dan "peranti berdekatan" untuk mencari telefon berdekatan melalui Bluetooth dan Wi-Fi. Aplikasi ini menggunakannya untuk itu sahaja; ia tidak membaca, menyimpan atau menghantar lokasi anda.
+Aplikasi ini tidak meminta kebenaran lokasi, Bluetooth atau "peranti berdekatan".
 
 Jika anda memasang aplikasi ini daripada pautan jemputan, Google Play menyampaikan jemputan itu kepada aplikasi supaya sesi dibuka kali pertama aplikasi dilancarkan. Ia dibaca dalam telefon anda dan tidak dihantar ke mana-mana.
 
