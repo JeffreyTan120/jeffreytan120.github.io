@@ -1,23 +1,23 @@
 ---
-layout: fidglow
-title: "Terms of use · Fidglow"
-description: "The terms of use of Fidglow."
+layout: fidget-toys
+title: "Terms of use · Fidget Toys"
+description: "The terms of use of Fidget Toys."
 ---
 
 # Terms of use
 
 _Last updated: 17 December 2026_
 
-These terms cover your use of Fidglow ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By using the app you agree to them.
+These terms cover your use of Fidget Toys ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By using the app you agree to them.
 
 ## Using the app
 
 You may use the app for your own personal, non-commercial use. Please do not copy, resell or take apart the app, or use it to break any law.
 
 
-## Fidglow Plus
+## Fidget Toys Plus
 
-Fidglow Plus is a one-time purchase made through Google Play. It unlocks the extra toys and pop sounds on the Google account that bought it, on any phone signed in to that account; use "Restore" in the app to get it back after reinstalling. Payments and refunds are handled by Google Play under its own terms and refund policy.
+Fidget Toys Plus is a one-time purchase made through Google Play. It unlocks the extra toys and pop sounds on the Google account that bought it, on any phone signed in to that account; use "Restore" in the app to get it back after reinstalling. Payments and refunds are handled by Google Play under its own terms and refund policy.
 
 
 ## The app as it is
