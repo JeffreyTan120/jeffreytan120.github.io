@@ -8,7 +8,7 @@ description: "The terms of use of Music Player: MP3 & Visualizer."
 
 _Last updated: 16 December 2026_
 
-These terms apply to your use of Music Player: MP3 & Visualizer ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By installing or using the app you agree to them. The app is also covered by our privacy policy (Settings → Privacy policy).
+These terms apply to your use of Music Player: MP3 & Radio ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By installing or using the app you agree to them. The app is also covered by our privacy policy (Settings → Privacy policy).
 
 ## Using the app
 

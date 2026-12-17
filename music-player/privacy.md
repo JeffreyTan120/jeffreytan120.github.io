@@ -8,7 +8,7 @@ description: "What Music Player: MP3 & Visualizer does with information: no acco
 
 _Last updated: 17 December 2026_
 
-This policy explains what Music Player: MP3 & Visualizer ("the app") does with information. The app is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"), who is responsible for it. In short: the app has no accounts, no ads and no analytics, and we run no server that collects or stores anything about you. The little that does leave your phone is described below, with why.
+This policy explains what Music Player: MP3 & Radio ("the app") does with information. The app is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"), who is responsible for it. In short: the app has no accounts, no ads and no analytics, and we run no server that collects or stores anything about you. The little that does leave your phone is described below, with why.
 
 ## Your music
 

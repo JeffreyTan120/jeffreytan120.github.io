@@ -8,7 +8,7 @@ description: "Apa yang dilakukan oleh Music Player: MP3 & Visualizer dengan makl
 
 _Kemas kini terakhir: 17 Disember 2026_
 
-Dasar ini menerangkan apa yang dilakukan oleh Music Player: MP3 & Visualizer ("aplikasi ini") dengan maklumat. Aplikasi ini dibuat oleh Cloud Cinder Technology (no. pendaftaran SSM 202603290103), perniagaan milik Jeffrey Tan Wai Hock di Malaysia ("kami"), yang bertanggungjawab ke atasnya. Ringkasnya: aplikasi ini tiada akaun, tiada iklan dan tiada analitik, dan kami tidak menjalankan pelayan yang mengumpul atau menyimpan apa-apa tentang anda. Sedikit maklumat yang keluar dari telefon anda diterangkan di bawah, bersama sebabnya.
+Dasar ini menerangkan apa yang dilakukan oleh Music Player: MP3 & Radio ("aplikasi ini") dengan maklumat. Aplikasi ini dibuat oleh Cloud Cinder Technology (no. pendaftaran SSM 202603290103), perniagaan milik Jeffrey Tan Wai Hock di Malaysia ("kami"), yang bertanggungjawab ke atasnya. Ringkasnya: aplikasi ini tiada akaun, tiada iklan dan tiada analitik, dan kami tidak menjalankan pelayan yang mengumpul atau menyimpan apa-apa tentang anda. Sedikit maklumat yang keluar dari telefon anda diterangkan di bawah, bersama sebabnya.
 
 ## Muzik anda
 
