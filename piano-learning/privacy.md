@@ -1,0 +1,40 @@
+---
+layout: piano-learning
+title: "Privacy policy · Piano Learning"
+description: "What Piano Learning: Listen & Play does with information: no accounts, no ads, nothing collected."
+---
+
+# Privacy policy
+
+_Piano Learning: Listen & Play · last updated: 18 December 2026_
+
+This policy explains what Piano Learning: Listen & Play ("the app") does with information. The app is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). In short: the app has no accounts, no ads and no analytics, and it collects nothing.
+
+## What the app uses
+
+- Sound: the app plays the melodies and the notes you play through your phone's speaker or headphones.
+- Google Play billing: only if you choose to buy Piano Learning Plus. The payment is handled by Google Play under Google's own privacy policy; the app never sees your payment details. The app only learns from Google Play whether Plus has been bought, and remembers that on your phone.
+
+The app does not use your location, your contacts, your files, the camera or the microphone.
+
+## What stays on your phone
+
+Your progress and settings (levels, stars, songs learned, the sound and scene you picked, and whether Plus is unlocked) are kept on your phone only. Uninstalling the app or clearing its data removes them.
+
+## What we collect
+
+Nothing. The app sends no information to us or to anyone else. If you use "Send feedback", your own email app opens with our address, and a subject naming the app's version, your phone's model and its Android version; nothing is sent unless you send that email yourself.
+
+## Children
+
+The app is made for everyone, children included. It collects no personal information from anyone, children included: no name, email, age, location, device identifier or usage data, and it has no ads, no chat and no sign-in. It follows the US Children's Online Privacy Protection Act (COPPA) and Google Play's Families policy.
+
+Anything that spends money or leaves the app (buying Plus, managing a subscription, rating, sharing, sending feedback) first asks a grown-up to answer a short sum. Purchases also go through Google Play, where parents can require approval or a password for every purchase (Google Play settings, or Family Link).
+
+## Changes
+
+If this policy changes, the new version will be posted here with a new date.
+
+## Contact
+
+Questions about this policy: support@cloudcinder.com
