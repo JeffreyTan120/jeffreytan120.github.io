@@ -1,3 +1,5 @@
 title: Translator Pro
 description: Privacy policy and terms of use
 lang: en
+# Android app links (Music Player invite links): Jekyll skips dot folders unless included.
+include: [".well-known"]
