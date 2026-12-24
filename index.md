@@ -12,7 +12,7 @@ Privacy policies and terms of use for the apps made by Cloud Cinder Technology.
 A translator for text, voice, the camera and your screen, working on your phone.
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.cloudwillow.translatorpro)
-- [Privacy Policy](privacy) · [Dasar Privasi (Bahasa Melayu)](privacy-ms)
+- [Privacy Policy](privacy)
 - [Terms of Use](terms)
 
 ## Music Player: MP3 & Radio
@@ -20,7 +20,7 @@ A translator for text, voice, the camera and your screen, working on your phone.
 Plays the music on your phone and radio stations from around the world, with visualizers that move to the sound.
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.cloudcinder.musicplayer)
-- [Privacy Policy](music-player/privacy) · [Dasar Privasi (Bahasa Melayu)](music-player/privacy-ms)
+- [Privacy Policy](music-player/privacy)
 - [Terms of Use](music-player/terms)
 
 ## Fidget Toys & Bubble Wrap Pop
