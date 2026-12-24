@@ -6,7 +6,7 @@ description: "The terms of use of Fidget Toys."
 
 # Terms of use
 
-_Last updated: 17 December 2026_
+_Last updated: 24 December 2026_
 
 These terms cover your use of Fidget Toys ("the app"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By using the app you agree to them.
 
@@ -17,9 +17,14 @@ You may use the app for your own personal, non-commercial use. Please do not cop
 
 ## Fidget Toys Plus
 
-Fidget Toys Plus is a one-time purchase made through Google Play. It unlocks the extra toys and pop sounds on the Google account that bought it, on any phone signed in to that account; use "Restore" in the app to get it back after reinstalling. Payments and refunds are handled by Google Play under its own terms and refund policy.
+Fidget Toys Plus is a one-time purchase made through Google Play. It unlocks the extra toys, themes and pop sounds, including toys and themes added later, on the Google account that bought it, on any phone signed in to that account; use "Restore" in the app to get it back after reinstalling. Payments and refunds are handled by Google Play under its own terms and refund policy.
 
 If you are under 18, please ask a parent or guardian before buying. The app asks a grown-up before every purchase.
+
+
+## Theme Pack
+
+The Theme Pack was sold on its own before Fidget Toys Plus included the themes. It is no longer sold. If you bought it, you keep every theme on every toy you can play, on the Google account that bought it; "Restore" brings it back after reinstalling.
 
 
 ## The app as it is
