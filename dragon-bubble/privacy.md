@@ -19,7 +19,7 @@ The game does not use your location, your contacts, your files, the camera or th
 
 ## What stays on your phone
 
-Your coins, your accessories, your dragon's colour, your best score, the sound setting, an interrupted game and the payments already turned into coins are kept on your phone. If the backup of your phone is turned on, Android may keep a copy of them in your own Google account; we can't see it. Uninstalling the game or clearing its data removes them from the phone.
+Your coins, your accessories, your dragon's colour, your best scores, the sound setting, an interrupted game and the payments already turned into coins are kept on your phone. If the backup of your phone is turned on, Android may keep a copy of them in your own Google account; we can't see it. Uninstalling the game or clearing its data removes them from the phone.
 
 ## What we collect
 
