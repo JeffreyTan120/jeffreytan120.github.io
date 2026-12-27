@@ -6,7 +6,7 @@ description: "What Music Player: MP3 & Radio does with information: no accounts,
 
 # Privacy policy
 
-_Last updated: 17 December 2026_
+_Last updated: 27 December 2026_
 
 This policy explains what Music Player: MP3 & Radio ("the app") does with information. The app is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"), who is responsible for it. In short: the app has no accounts, no ads and no analytics, and we run no server that collects or stores anything about you. The little that does leave your phone is described below, with why.
 
@@ -33,6 +33,8 @@ Friends far away join with a link. The two phones (or the phone and the browser)
 The app does not ask for location, Bluetooth or "nearby devices" permissions.
 
 If you install the app from an invite link, Google Play passes the invite on to the app so the session opens on first launch. It is read on your phone and not sent anywhere.
+
+The app asks Google Play on your phone whether a newer version is out, so it can offer it to you. Google Play handles this; nothing is sent to us.
 
 
 ## Online music and links
@@ -63,7 +65,7 @@ Music Player Plus is bought through Google Play, once or as a subscription. Goog
 
 - To make the features you choose work (Listen together, the Audius and Radio tabs, Music Player Plus): to provide the app you asked for (in the EU and the UK, the legal basis is performing our contract with you).
 - To answer your emails and fix problems: our legitimate interest in supporting the app and the people who use it.
-- Google Play (purchases, ratings, install invites), Audius, Radio Browser and the radio stations handle what reaches them as their own businesses, under their own privacy policies.
+- Google Play (purchases, ratings, install invites, updates), Audius, Radio Browser and the radio stations handle what reaches them as their own businesses, under their own privacy policies.
 
 
 ## Where information goes

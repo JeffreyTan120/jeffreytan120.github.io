@@ -6,7 +6,7 @@ description: "Apa yang dilakukan oleh Music Player: MP3 & Radio dengan maklumat:
 
 # Dasar privasi
 
-_Kemas kini terakhir: 17 Disember 2026_
+_Kemas kini terakhir: 27 Disember 2026_
 
 Dasar ini menerangkan apa yang dilakukan oleh Music Player: MP3 & Radio ("aplikasi ini") dengan maklumat. Aplikasi ini dibuat oleh Cloud Cinder Technology (no. pendaftaran SSM 202603290103), perniagaan milik Jeffrey Tan Wai Hock di Malaysia ("kami"), yang bertanggungjawab ke atasnya. Ringkasnya: aplikasi ini tiada akaun, tiada iklan dan tiada analitik, dan kami tidak menjalankan pelayan yang mengumpul atau menyimpan apa-apa tentang anda. Sedikit maklumat yang keluar dari telefon anda diterangkan di bawah, bersama sebabnya.
 
@@ -33,6 +33,8 @@ Rakan yang jauh menyertai melalui pautan. Kedua-dua telefon (atau telefon dan pe
 Aplikasi ini tidak meminta kebenaran lokasi, Bluetooth atau "peranti berdekatan".
 
 Jika anda memasang aplikasi ini daripada pautan jemputan, Google Play menyampaikan jemputan itu kepada aplikasi supaya sesi dibuka kali pertama aplikasi dilancarkan. Ia dibaca dalam telefon anda dan tidak dihantar ke mana-mana.
+
+Aplikasi ini bertanya kepada Google Play dalam telefon anda sama ada versi baharu sudah ada, supaya ia dapat ditawarkan kepada anda. Google Play menguruskan hal ini; tiada apa-apa dihantar kepada kami.
 
 
 ## Muzik dalam talian dan pautan
@@ -63,7 +65,7 @@ Music Player Plus dibeli melalui Google Play, sekali sahaja atau sebagai langgan
 
 - Untuk menjalankan ciri yang anda pilih (Listen together, tab Audius dan Radio, Music Player Plus): untuk menyediakan aplikasi yang anda minta (di EU dan UK, asas undang-undangnya ialah pelaksanaan kontrak kami dengan anda).
 - Untuk membalas e-mel anda dan membetulkan masalah: kepentingan sah kami dalam menyokong aplikasi ini dan penggunanya.
-- Google Play (pembelian, penilaian, jemputan pemasangan), Audius, Radio Browser dan stesen radio menguruskan apa yang sampai kepada mereka sebagai perniagaan mereka sendiri, di bawah dasar privasi mereka sendiri.
+- Google Play (pembelian, penilaian, jemputan pemasangan, kemas kini), Audius, Radio Browser dan stesen radio menguruskan apa yang sampai kepada mereka sebagai perniagaan mereka sendiri, di bawah dasar privasi mereka sendiri.
 
 
 ## Ke mana maklumat pergi
