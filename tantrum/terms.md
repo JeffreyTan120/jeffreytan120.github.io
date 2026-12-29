@@ -16,7 +16,7 @@ You may use the game for your own personal, non-commercial use. Recording it or 
 
 ## What the game shows
 
-The game is a cartoon about a baby dragon that knocks over toy-like buildings and gobbles up toy-like people. It is meant for players aged 13 and over. Nothing in it is meant to show real places, people or events.
+The game is a cartoon about a baby dragon that knocks over toy-like buildings and gobbles up little toy robots. It is meant for players aged 13 and over. Nothing in it is meant to show real places, people or events.
 
 ## Coins and scales
 
