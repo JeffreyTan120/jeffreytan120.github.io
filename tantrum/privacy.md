@@ -6,7 +6,7 @@ description: "What Tantrum does with information: no accounts, no ads, and what 
 
 # Privacy policy
 
-_Last updated: 28 December 2026_
+_Last updated: 30 December 2026_
 
 This policy explains what Tantrum ("the game") does with information. The game is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). In short: the game has no accounts and no ads, and it does not follow how you play. If you start a purchase of the full game, Google Play handles it, and a report about that purchase goes to Unity, the maker of the shop software inside the game.
 
@@ -15,12 +15,13 @@ This policy explains what Tantrum ("the game") does with information. The game i
 - Internet: to talk to Google Play about the full game, and to send the purchase report described below.
 - Vibration: to play a short vibration at some moments.
 - Google Play billing: to show the price of the full game, to sell it if you choose to buy it, and to check whether you already own it. The payment is handled by Google Play under [Google's own privacy policy](https://policies.google.com/privacy); the game never sees your payment details. It only learns from Google Play that the full game was bought and the order number.
+- Google Play updates: the game asks the Google Play Store app on your phone whether a newer version is out. Google Play handles the check and the download under Google's own privacy policy; the game only learns whether a newer version is there and whether it has been downloaded.
 
 The game does not use your location, your contacts, your files, the camera or the microphone.
 
 ## What stays on your phone
 
-Your progress, coins, upgrades, settings and whether you own the full game are kept on your phone. If the backup of your phone is turned on, Android may keep a copy of them in your own Google account; we can't see it. Uninstalling the game or clearing its data removes them from the phone.
+Your progress, coins, upgrades, settings, whether you own the full game and the last update you said no to are kept on your phone. If the backup of your phone is turned on, Android may keep a copy of them in your own Google account; we can't see it. Uninstalling the game or clearing its data removes them from the phone.
 
 ## The purchase report to Unity
 
