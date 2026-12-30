@@ -6,7 +6,7 @@ description: "What Dragon Bubble does with information: no accounts, no ads, no 
 
 # Privacy policy
 
-_Last updated: 25 December 2026_
+_Last updated: 30 December 2026_
 
 This policy explains what Dragon Bubble ("the game") does with information. The game is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). In short: the game has no accounts, no ads and no analytics, and it collects nothing.
 
@@ -14,6 +14,7 @@ This policy explains what Dragon Bubble ("the game") does with information. The 
 
 - Vibration: to play a short vibration at some moments in the game.
 - Google Play billing: only if you choose to buy coins. The payment is handled by Google Play under Google's own privacy policy; the game never sees your payment details. The game only learns from Google Play which coin pack was paid for, and adds the coins on your phone.
+- Google Play updates: the game asks the Google Play Store app on your phone whether a newer version is out. Google Play handles the check and the download under Google's own privacy policy; the game only learns whether a newer version is there and whether it has been downloaded.
 
 The game does not use your location, your contacts, your files, the camera or the microphone. It has no permission to use the internet.
 
