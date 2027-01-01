@@ -6,7 +6,7 @@ description: "The terms of use of Hamster Harbor."
 
 # Terms of use
 
-_Last updated: 25 December 2026_
+_Last updated: 1 January 2027_
 
 These terms cover your use of Hamster Harbor ("the game"), made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). By using the game you agree to them.
 
@@ -16,7 +16,7 @@ You may use the game for your own personal, non-commercial use. Please do not co
 
 ## Buttons and gems
 
-Buttons are earned by playing. Gems can be bought in packs through Google Play and pay for extras in the game, such as automatic aiming. Buttons, gems and everything they pay for work only in the game: they have no money value, and can't be exchanged for money or passed on to someone else.
+Buttons are earned by playing. Gems can be bought in packs through Google Play and pay for extras in the game, such as automatic aiming, looks for your boat or more buttons. Buttons, gems and everything they pay for work only in the game: they have no money value, and can't be exchanged for money or passed on to someone else.
 
 They are kept on your phone, not on a server. Uninstalling the game or clearing its data removes them, unless your phone's own backup brings them back.
 

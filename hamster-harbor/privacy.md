@@ -6,7 +6,7 @@ description: "What Hamster Harbor does with information: no accounts, ads only w
 
 # Privacy policy
 
-_Last updated: 25 December 2026_
+_Last updated: 30 December 2026_
 
 This policy explains what Hamster Harbor ("the game") does with information. The game is made by Cloud Cinder Technology (SSM registration no. 202603290103), the business of Jeffrey Tan Wai Hock in Malaysia ("we", "us"). In short: the game has no accounts and no analytics of ours, and we receive nothing about you. If you choose to watch a short ad for a reward, Google shows it and collects some information to do so.
 
@@ -15,6 +15,7 @@ This policy explains what Hamster Harbor ("the game") does with information. The
 - Internet: to talk to Google Play about purchases and, if you choose to watch one, to load an ad.
 - Vibration: to play a short vibration at some moments. You can turn it off in the settings.
 - Google Play billing: only if you choose to buy gems or the pass that skips ads. The payment is handled by Google Play under Google's own privacy policy; the game never sees your payment details. The game only learns from Google Play what was paid for and the order number.
+- Google Play updates: the game asks the Google Play Store app on your phone whether a newer version is out. Google Play handles the check and the download under Google's own privacy policy; the game only learns whether a newer version is there and whether it has been downloaded.
 
 The game does not use your exact location, your contacts, your files, the camera or the microphone.
 
